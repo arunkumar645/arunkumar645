@@ -115,7 +115,7 @@
 > 💡 **Tip:** Click any project below to expand its details.
 
 <details open>
-<summary><b>🔧 AttenEase · Digital Campus Permission & Attendance System</b></summary>
+<summary><b>🔧 AttendEase · Digital Campus Permission & Attendance System</b></summary>
 
 A digital permission and attendance system that connects **students**, **faculty** and **HODs** in a single workflow.
 
@@ -127,23 +127,6 @@ A digital permission and attendance system that connects **students**, **faculty
 **Tech:** Java · Spring Boot · REST APIs · MySQL
 
 </details>
-
-<details>
-<summary><b>🛰️ RemoteScreen Connect · WebRTC Screen Sharing (In Progress)</b></summary>
-
-A screen-sharing app built as a **Chrome Extension (Manifest V3)** plus a **React + Node.js** web app, with real-time streaming.
-
-- 📡 Live screen streaming with **WebRTC**
-- 🔄 Real-time signalling with **Socket.IO**
-- ✅ Explicit owner approval before any remote control
-- 👁️ Visible sharing indicator at all times
-- ⏱️ Automatic session expiry for security
-- 🗂️ Optional session history with Supabase
-
-**Tech:** React (Vite) · Node.js · Express · Socket.IO · WebRTC · Chrome Extension APIs · JavaScript
-
-</details>
-
 <details>
 <summary><b>✈️ AeroPass · Airline Reservation System</b></summary>
 
