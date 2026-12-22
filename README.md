@@ -1,75 +1,86 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=230&section=header&text=Arun%20Kumar%20Terala&fontSize=54&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Java%20%E2%80%A2%20Full%20Stack%20%E2%80%A2%20React&descAlignY=58&descSize=20" width="100%" alt="Header"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:7b2ff7&height=250&section=header&text=Arun%20Kumar%20Terala&fontSize=58&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Java%20%E2%80%A2%20Full%20Stack%20%E2%80%A2%20React%20%E2%80%A2%20AI&descAlignY=60&descSize=21" width="100%" alt="Header"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00BFFF&center=true&vCenter=true&multiline=true&width=900&height=90&lines=Java+%26+Full+Stack+Developer;React+%2B+Spring+Boot+%E2%80%A2+Building+Scalable+Apps;AI+Research+Intern+%40+IIIT+Hyderabad;Open+to+Internships+%26+Entry-Level+Engineering+Roles" alt="Typing animation"/>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=24&duration=3000&pause=900&color=A78BFA&center=true&vCenter=true&multiline=true&width=950&height=100&lines=%3E+Java+%26+Spring+Boot+Developer;%3E+Building+full-stack+apps+with+React;%3E+AI+Research+%40+IIIT+Hyderabad;%3E+Open+to+SDE+%26+Internship+roles" alt="Typing animation"/>
 
 <br/>
 
-<img src="https://img.shields.io/badge/Status-Open_to_Work-success?style=for-the-badge" />
-<img src="https://img.shields.io/badge/CGPA-8.66-blue?style=for-the-badge" />
-<img src="https://img.shields.io/badge/Location-Hyderabad%2C_India-orange?style=for-the-badge" />
+![Status](https://img.shields.io/badge/STATUS-OPEN_TO_WORK-22C55E?style=for-the-badge)
+![CGPA](https://img.shields.io/badge/CGPA-8.66-7B2FF7?style=for-the-badge)
+![Location](https://img.shields.io/badge/HYDERABAD-INDIA-00C2FF?style=for-the-badge)
 
 </div>
 
----
-
-<a id="top"></a>
+<br/>
 
 <div align="center">
 
-| [👤 About](#about) | [💼 Experience](#experience) | [🛠️ Skills](#skills) | [🚀 Projects](#projects) | [📊 GitHub](#github-stats) | [📬 Contact](#contact) |
-|:---:|:---:|:---:|:---:|:---:|:---:|
+[![ABOUT](https://img.shields.io/badge/ABOUT-7B2FF7?style=for-the-badge)](#about)
+[![JOURNEY](https://img.shields.io/badge/JOURNEY-00C2FF?style=for-the-badge)](#journey)
+[![SKILLS](https://img.shields.io/badge/SKILLS-FF2E97?style=for-the-badge)](#skills)
+[![PROJECTS](https://img.shields.io/badge/PROJECTS-22C55E?style=for-the-badge)](#projects)
+[![STATS](https://img.shields.io/badge/STATS-F59E0B?style=for-the-badge)](#stats)
+[![CONTACT](https://img.shields.io/badge/CONTACT-0EA5E9?style=for-the-badge)](#contact)
 
 </div>
 
----
-
 <a id="about"></a>
 
-## 👤 About Me
+## 👋 About Me
 
-- 🎓 **B.Tech, Computer Science Engineering** at Malla Reddy University (2023 – Present) · **CGPA 8.66**
-- 💻 Passionate about **Java**, **Full Stack Development** and **problem solving**
-- 🧠 Hands-on with **AI research and annotation** work, plus web apps built with **React** and **Spring Boot**
-- 📚 Continuous learner · DSA enthusiast · Open to internships and entry-level roles
+<table>
+<tr>
+<td width="50%" valign="top">
 
-<details>
-<summary><b>🎯 At a glance (click to expand)</b></summary>
+### 👤 Who I am
 
-| | |
-|:---|:---|
-| **Role I'm targeting** | Java Developer · Full Stack Developer · Software Engineer (Fresher) |
-| **Strongest areas** | Java, OOP, SQL/MySQL, React, Spring Boot REST APIs |
-| **Currently** | Building RemoteScreen Connect (WebRTC screen sharing) |
-| **Learning** | Data structures & algorithms, system design basics |
+🎓 **B.Tech, Computer Science Engineering**<br/>
+🏫 Malla Reddy University · 2023 – Present<br/>
+📈 **CGPA 8.66**<br/>
+📍 Hyderabad, Telangana, India
 
-</details>
+</td>
+<td width="50%" valign="top">
+
+### 🎯 What I do
+
+💻 Passionate about **Java** and **Full Stack Development**<br/>
+🔌 Backends with **Spring Boot** and **REST APIs**<br/>
+⚛️ Frontends with **React** and **JavaScript**<br/>
+🧠 Hands-on with **AI research and annotation**
+
+</td>
+</tr>
+</table>
 
 ---
 
-<a id="experience"></a>
+<a id="journey"></a>
 
-## 💼 Experience
+## 🗺️ My Journey
 
-<details open>
-<summary><b>🤖 AI Research Intern</b> · Vishwam.ai (IIIT Hyderabad) · Oct 2025</summary>
-
-- Worked on AI research tasks as part of the Vishwam.ai internship program at IIIT Hyderabad.
-
-</details>
+<table>
+<tr>
+<td align="center">🎓<br/><b>2023 → Now</b></td>
+<td align="center">🧪<br/><b>Oct 2025</b></td>
+<td align="center">🏷️<br/><b>2026</b></td>
+<td align="center">⚛️<br/><b>2026</b></td>
+</tr>
+<tr>
+<td align="center"><b>B.Tech CSE</b><br/>Malla Reddy University</td>
+<td align="center"><b>AI Research Intern</b><br/>Vishwam.ai · IIIT Hyderabad</td>
+<td align="center"><b>AI Annotation Intern</b><br/>Tao Digitals</td>
+<td align="center"><b>Technical Team Member</b><br/>TutoLink LLP · EdTech</td>
+</tr>
+</table>
 
 <details>
-<summary><b>🏷️ AI Annotation Intern</b> · Tao Digitals · 2026</summary>
+<summary><b>🔍 Expand experience details</b></summary>
 
-- Worked on AI data annotation tasks, improving the quality of training data.
-
-</details>
-
-<details>
-<summary><b>⚛️ Technical Team Member</b> · TutoLink LLP (EdTech Startup, Hyderabad) · 2026</summary>
-
-- Contributed to the frontend of an EdTech platform using **React.js** and **JavaScript**.
+- 🧪 **AI Research Intern** (Vishwam.ai, IIIT Hyderabad, Oct 2025): add 1–2 bullets on what you actually worked on
+- 🏷️ **AI Annotation Intern** (Tao Digitals, 2026): add 1–2 bullets with a measurable result
+- ⚛️ **Technical Team Member** (TutoLink LLP, 2026): built frontend features with **React.js** and **JavaScript** for an EdTech startup
 
 </details>
 
@@ -77,34 +88,52 @@
 
 <a id="skills"></a>
 
-## 🛠️ Skills
+## 🛠️ Tech Arsenal
 
-<div align="center">
+<table>
+<tr><td><b>☕ Languages</b></td><td>
 
-### 💻 Languages
-<img src="https://skillicons.dev/icons?i=java,js,python,html,css,sql&theme=dark" />
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
 
-### 🎨 Frontend
-<img src="https://skillicons.dev/icons?i=react,bootstrap,tailwind&theme=dark" />
+</td></tr>
+<tr><td><b>🎨 Frontend</b></td><td>
 
-### ⚙️ Backend & Database
-<img src="https://skillicons.dev/icons?i=spring,nodejs,express,mysql,mongodb&theme=dark" />
+![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
+![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=flat-square&logo=bootstrap&logoColor=white)
+![Tailwind](https://img.shields.io/badge/Tailwind-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
 
-### 🧰 Tools
-<img src="https://skillicons.dev/icons?i=git,github,vscode,idea,postman,figma,linux&theme=dark" />
+</td></tr>
+<tr><td><b>⚙️ Backend & DB</b></td><td>
 
-</div>
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
+![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
 
-<details>
-<summary><b>📘 Core concepts (click to expand)</b></summary>
+</td></tr>
+<tr><td><b>🧰 Tools</b></td><td>
 
-- ☕ Object-Oriented Programming (OOP) · Collections & Exceptions
-- 🗄️ JDBC · SQL queries · relational database design
-- 🔌 REST API design · Spring Boot · request/response flow
-- 🧩 Data Structures & Algorithms (DSA)
-- 🌐 Responsive UI with React, Bootstrap and CSS3
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)
+![IntelliJ](https://img.shields.io/badge/IntelliJ-000000?style=flat-square&logo=intellijidea&logoColor=white)
+![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white)
+![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
 
-</details>
+</td></tr>
+<tr><td><b>🧩 Core</b></td><td>
+
+`OOP` · `Collections` · `JDBC` · `REST APIs` · `DSA` · `Responsive UI`
+
+</td></tr>
+</table>
 
 ---
 
@@ -112,113 +141,135 @@
 
 ## 🚀 Featured Projects
 
-> 💡 **Tip:** Click any project below to expand its details.
+<table>
+<tr>
+<td width="50%" valign="top">
 
-<details open>
-<summary><b>🔧 AttendEase · Digital Campus Permission & Attendance System</b></summary>
+### 🔧 AttendEase
+Digital campus permission & attendance system linking **students, faculty and HODs**.
 
-A digital permission and attendance system that connects **students**, **faculty** and **HODs** in a single workflow.
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
 
+</td>
+<td width="50%" valign="top">
+
+### ✈️ AeroPass
+Airline reservation system with search, booking, payments and digital tickets.
+
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![JDBC](https://img.shields.io/badge/JDBC-007396?style=flat-square)
+
+[![Repo](https://img.shields.io/badge/VIEW_REPO-000000?style=flat-square&logo=github&logoColor=white)](https://github.com/arunkumar645/Aeropass-Air-line-Reservation-System)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 🌾 Grain Merchant System
+Web marketplace connecting **farmers, merchants and buyers** with role-based dashboards.
+
+![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=flat-square&logo=bootstrap&logoColor=white)
+
+[![Repo](https://img.shields.io/badge/VIEW_REPO-000000?style=flat-square&logo=github&logoColor=white)](https://github.com/arunkumar645/Grain-Merchant-System)
+
+</td>
+<td width="50%" valign="top">
+
+### 🤖 Platform AI
+Searchable directory of hundreds of AI tools, organized by category.
+
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+
+[![Repo](https://img.shields.io/badge/VIEW_REPO-000000?style=flat-square&logo=github&logoColor=white)](https://github.com/arunkumar645/Platform-AI)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 🎬 CineBook
+Movie ticket booking desktop app with interactive seat selection.
+
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![JDBC](https://img.shields.io/badge/JDBC-007396?style=flat-square)
+
+[![Repo](https://img.shields.io/badge/VIEW_REPO-000000?style=flat-square&logo=github&logoColor=white)](https://github.com/arunkumar645/CineBook)
+
+</td>
+<td width="50%" valign="top" align="center">
+
+### 🚧 More coming soon
+Currently building new full-stack projects.<br/>
+Watch this space ✨
+
+</td>
+</tr>
+</table>
+
+<details>
+<summary><b>🔎 Deep dive: feature breakdown (click to expand)</b></summary>
+
+**🔧 AttendEase**
 - 🔐 Role-based workflow for students, faculty and HODs
-- 📝 Digital permission requests and approvals
+- 📝 Digital permission requests with approvals
 - 📋 Attendance tracking tied to approved permissions
 - 🤖 Integrated chatbot to answer student doubts
 
-**Tech:** Java · Spring Boot · REST APIs · MySQL
+**✈️ AeroPass**
+- 🔐 Secure login · ✈️ Flight search & booking · 📍 Destination selection
+- 💳 Payment gateway module · 🎫 Digital ticket generation · ⭐ Feedback system
 
-</details>
-<details>
-<summary><b>✈️ AeroPass · Airline Reservation System</b></summary>
+**🌾 Grain Merchant System**
+- 👨‍🌾 Farmer dashboard · 🛒 Buyer dashboard · 📦 Product & inventory management
+- 🔍 Search & filtering · 📱 Fully responsive design
 
-A desktop **Airline Reservation System** that simplifies the full flight booking process.
+**🤖 Platform AI**
+- 🗂️ Categories: image generation, video editing, coding assistants, writing, productivity
+- 🔍 Intelligent search · ⚡ Fast navigation
 
-- 🔐 Secure user authentication
-- ✈️ Flight search & booking
-- 📍 Destination selection
-- 💳 Payment gateway module
-- 🎫 Digital ticket generation
-- ⭐ Customer feedback system
-- 🗄️ MySQL database integration
-
-**Tech:** Java · Swing · JDBC · MySQL
-
-🔗 **Repo:** [github.com/arunkumar645/Aeropass-Air-line-Reservation-System](https://github.com/arunkumar645/Aeropass-Air-line-Reservation-System)
-
-</details>
-
-<details>
-<summary><b>🌾 Grain Merchant System · Agricultural Marketplace</b></summary>
-
-A web-based marketplace connecting **farmers, merchants and buyers** on one digital platform.
-
-- 👨‍🌾 Farmer dashboard
-- 🛒 Buyer dashboard
-- 🔐 User authentication
-- 📦 Product & inventory management
-- 🔍 Search & filtering
-- 📱 Fully responsive design
-
-**Tech:** React · JavaScript · Bootstrap · CSS
-
-🔗 **Repo:** [github.com/arunkumar645/Grain-Merchant-System](https://github.com/arunkumar645/Grain-Merchant-System)
-
-</details>
-
-<details>
-<summary><b>🤖 Platform AI · AI Tools Discovery Platform</b></summary>
-
-A responsive website that brings hundreds of AI tools together in one searchable, categorized place.
-
-- 🗂️ Categories: image generation, video editing, coding assistants, writing, productivity & business
-- 🔍 Intelligent search
-- 🎨 Modern responsive UI
-- ⚡ Fast navigation
-
-**Tech:** HTML · CSS · JavaScript · Bootstrap
-
-🔗 **Repo:** [github.com/arunkumar645/Platform-AI](https://github.com/arunkumar645/Platform-AI)
-
-</details>
-
-<details>
-<summary><b>🎬 CineBook · Movie Ticket Booking System</b></summary>
-
-A desktop **Movie Ticket Booking System** with an interactive GUI.
-
-- 🎥 Movie selection & show scheduling
-- 🪑 Interactive seat selection
-- 💳 Payment module
-- 🎫 Ticket & booking confirmation generation
-- 🗄️ MySQL integration
-
-**Tech:** Java · Swing · JDBC · MySQL
-
-🔗 **Repo:** [github.com/arunkumar645/CineBook](https://github.com/arunkumar645/CineBook)
+**🎬 CineBook**
+- 🎥 Movie selection & show scheduling · 🪑 Interactive seat selection
+- 💳 Payment module · 🎫 Ticket confirmation · 🗄️ MySQL integration
 
 </details>
 
 ---
 
-<a id="github-stats"></a>
+<a id="stats"></a>
 
 ## 📊 GitHub Stats
 
+<table>
+<tr>
+<td width="50%" align="center">
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=arunkumar645&show_icons=true&theme=radical&hide_border=true&include_all_commits=true" alt="GitHub Stats"/>
+</td>
+<td width="50%" align="center">
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=arunkumar645&layout=compact&theme=radical&hide_border=true" alt="Top Languages"/>
+</td>
+</tr>
+</table>
+
 <div align="center">
 
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=arunkumar645&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" alt="GitHub Stats"/>
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=arunkumar645&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages"/>
+<img src="https://streak-stats.demolab.com?user=arunkumar645&theme=dark&hide_border=true" alt="GitHub Streak"/>
 
 <br/><br/>
 
-<img src="https://streak-stats.demolab.com?user=arunkumar645&theme=tokyonight&hide_border=true" alt="GitHub Streak"/>
+<img src="https://github-profile-trophy.vercel.app/?username=arunkumar645&theme=radical&no-frame=true&row=1&column=7" alt="Trophies"/>
 
 <br/><br/>
 
-<img src="https://github-profile-trophy.vercel.app/?username=arunkumar645&theme=tokyonight&no-frame=true&row=1&column=7" alt="Trophies"/>
-
-<br/><br/>
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=arunkumar645&theme=tokyo-night&hide_border=true" alt="Activity Graph"/>
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=arunkumar645&theme=react-dark&hide_border=true" alt="Activity Graph"/>
 
 </div>
 
@@ -230,25 +281,19 @@ A desktop **Movie Ticket Booking System** with an interactive GUI.
 
 <div align="center">
 
-I'm open to **internships**, **entry-level roles** and **collaborations**. The fastest way to reach me is email.
+I'm open to **internships**, **entry-level roles** and **collaborations**. Email is the fastest way to reach me.
 
-<a href="mailto:arunkumarterala@gmail.com">
-  <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
-</a>
-<a href="https://www.linkedin.com/in/arunkumar-terala-1012a12aa/" target="_blank">
-  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-</a>
-<a href="https://github.com/arunkumar645" target="_blank">
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
-</a>
+[![Email](https://img.shields.io/badge/EMAIL-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:arunkumarterala@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/arunkumar-terala-1012a12aa/)
+[![GitHub](https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/arunkumar645)
 
-<br/><br/>
+<br/>
 
 📧 **arunkumarterala@gmail.com**
 
 <br/>
 
-[⬆️ Back to top](#top)
+[⬆️ Back to top](#)
 
 </div>
 
@@ -260,6 +305,8 @@ I'm open to **internships**, **entry-level roles** and **collaborations**. The f
 
 ⭐ If you like my work, consider starring the repositories!
 
-<img src="https://komarev.com/ghpvc/?username=arunkumar645&label=Profile%20Views&color=00BFFF&style=for-the-badge" alt="Profile Views"/>
+<img src="https://komarev.com/ghpvc/?username=arunkumar645&label=PROFILE%20VIEWS&color=7B2FF7&style=flat-square" alt="Profile Views"/>
 
 </div>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7b2ff7,100:00c2ff&height=120&section=footer" width="100%" alt="Footer"/>
